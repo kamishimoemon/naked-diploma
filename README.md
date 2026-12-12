@@ -1,6 +1,8 @@
-# Diploma
+# Naked Diploma
 
-An academic transcript and diploma management application powered by Naked Java.
+A temporary shared workspace for two independent projects: Naked Java, a reusable Naked Objects framework, and Diploma, an academic transcript and diploma management application.
+
+The repository will be renamed from `diploma` to `naked-diploma` after this bootstrap pull request is merged. The names and Maven coordinates of both projects remain unchanged.
 
 ## Workspace
 
