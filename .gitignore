@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+.env
